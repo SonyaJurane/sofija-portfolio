@@ -21,15 +21,6 @@ export default function Home() {
         {/* Dark overlay */}
         <div className="absolute inset-0 bg-black/35" />
 
-        {/* Grain texture overlay */}
-        <div
-          className="absolute inset-0 opacity-[0.35] pointer-events-none"
-          style={{
-            backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23noise)' opacity='1'/%3E%3C/svg%3E")`,
-            backgroundRepeat: "repeat",
-          }}
-        />
-
         {/* Hero content */}
         <div className="relative z-10 flex flex-col items-center text-center px-6 w-full">
           <h1
@@ -43,7 +34,7 @@ export default function Home() {
               Product Designer
             </em>
             <br />
-            and nature lover
+            based in Trento
           </h1>
 
           {/* CTAs */}
